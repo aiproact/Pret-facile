@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Gestion Prêt Facile</title><meta name="theme-color" content="#0d2257"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icone.svg"><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header class="barre"><a href="index.html" class="marque"><img src="assets/icons/icone.svg" alt="" width="36" height="36">Prêt <span>Facile</span></a><nav>Gestion</nav></header>
+<main>
+<p id="message" class="retard" role="alert"></p>
+<form id="connexion" class="carte"><h1>Espace gestionnaire</h1><label>Clé secrète<input name="cle" type="password" required autocomplete="current-password"></label><button class="bouton">Entrer</button></form>
+<div id="espace" hidden>
+<div id="chiffres" class="chiffres"></div>
+<h2>Demandes en attente</h2><div id="demandes"></div>
+<h2>Prêts</h2><label>Rechercher (nom, numéro, téléphone)<input id="recherche" type="search"></label><div id="prets"></div>
+<p><button id="exporter" class="bouton secondaire">Exporter en CSV</button> <button id="quitter" class="lien">Se déconnecter</button></p>
+</div>
+</main>
+<script src="js/config.js"></script><script src="js/commun.js"></script><script src="js/gestion.js"></script>
+</body>
+</html>

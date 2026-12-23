@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Une personne aide une autre à gravir une montagne">
+<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2257"/><stop offset=".65" stop-color="#c9791f"/><stop offset="1" stop-color="#f6c453"/></linearGradient></defs>
+<rect width="800" height="400" fill="url(#c)"/><circle cx="520" cy="190" r="46" fill="#ffe9a8"/>
+<path d="M0 330L150 240 260 300 420 215 560 310 680 235 800 300V400H0Z" fill="#7a3d24" opacity=".7"/>
+<path d="M0 120L90 150 190 215 300 250 390 310 470 330 600 385 800 370V400H0Z" fill="#081433"/>
+<g stroke="#081433" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M262 160L272 200 245 228 240 244M272 200L298 222 302 246M265 170L305 190 338 215M265 170L240 196"/>
+<path d="M400 244L418 280 395 308 390 326M418 280L446 304 456 328M405 252L370 232 340 216M405 252L432 274"/>
+</g><g fill="#081433"><circle cx="270" cy="141" r="16"/><circle cx="392" cy="224" r="16"/><ellipse cx="247" cy="176" rx="14" ry="23" transform="rotate(20 247 176)"/><ellipse cx="426" cy="256" rx="14" ry="23" transform="rotate(-30 426 256)"/></g></svg>
